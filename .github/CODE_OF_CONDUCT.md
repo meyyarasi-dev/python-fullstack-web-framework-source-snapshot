@@ -1,3 +1,3 @@
-# Django Code of Conduct
+# Code of Conduct
 
 See https://www.djangoproject.com/conduct/.
