@@ -1,54 +1,37 @@
-======
-Django
-======
+===============================
+Python Full-Stack Web Framework
+===============================
 
-Django is a high-level Python web framework that encourages rapid development
-and clean, pragmatic design. Thanks for checking it out.
+An open-source Python framework codebase for studying server-side web
+development, database-backed applications, and application architecture.
 
-All documentation is in the "``docs``" directory and online at
-https://docs.djangoproject.com/en/stable/. If you're just getting started,
-here's how we recommend you read the docs:
+Features
+========
 
-* First, read ``docs/intro/install.txt`` for instructions on installing Django.
+* Model-based database access through an object-relational mapper (ORM).
+* URL routing, views, templates, and form processing.
+* Authentication, sessions, and administrative interfaces.
+* Database migrations, security mechanisms, and a test suite.
 
-* Next, work through the tutorials in order (``docs/intro/tutorial01.txt``,
-  ``docs/intro/tutorial02.txt``, etc.).
+Technology stack
+================
 
-* If you want to set up an actual deployment server, read
-  ``docs/howto/deployment/index.txt`` for instructions.
+Python, relational databases, HTML templates, JavaScript, and WSGI/ASGI.
 
-* You'll probably want to read through the topical guides (in ``docs/topics``)
-  next; from there you can jump to the HOWTOs (in ``docs/howto``) for specific
-  problems, and check out the reference (``docs/ref``) for gory details.
+Getting started
+===============
 
-* See ``docs/README`` for instructions on building an HTML version of the docs.
+1. Review the documentation directory and repository requirements.
+2. Follow the `upstream installation guide <https://docs.djangoproject.com/en/stable/intro/install/>`_.
+3. Explore the framework modules and run relevant tests using the documentation.
 
-Docs are updated rigorously. If you find any problems in the docs, or think
-they should be clarified in any way, please take 30 seconds to
-`fill out a ticket <https://code.djangoproject.com/newticket>`_. You can log in
-with your GitHub account, or with a DjangoProject account if you have one. Once
-you log in, a New Ticket button is available next to View Tickets.
+This snapshot has not been independently deployed or tested end to end.
 
-To get more help:
+Source attribution
+==================
 
-* Join the `Django Discord community <https://chat.djangoproject.com>`_.
-
-* Join the community on the `Django Forum <https://forum.djangoproject.com/>`_.
-
-To contribute to Django:
-
-* Check out https://docs.djangoproject.com/en/dev/internals/contributing/ for
-  information about getting involved.
-
-To run Django's test suite:
-
-* Follow the instructions in the "Unit tests" section of
-  ``docs/internals/contributing/writing-code/unit-tests.txt``, published online at
-  https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/unit-tests/#running-the-unit-tests
-
-Supporting the Development of Django
-====================================
-
-Django's development depends on your contributions.
-
-If you depend on Django, remember to support the Django Software Foundation: https://www.djangoproject.com/fundraising/
+This is an imported study snapshot of
+`Django <https://github.com/django/django>`_, not an independently authored
+framework. Original contributors retain credit. See
+`source provenance <SNAPSHOT_SOURCE.md>`_ and the
+`BSD 3-Clause license <LICENSE>`_.
