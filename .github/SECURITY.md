@@ -4,6 +4,6 @@ This repository is an imported open-source study snapshot, not an independently 
 
 ---
 
-# Django Security Policies
+# Security Policies
 
 Please see https://www.djangoproject.com/security/.
