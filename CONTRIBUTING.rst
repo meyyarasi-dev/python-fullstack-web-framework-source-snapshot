@@ -1,32 +1,29 @@
-======================
-Contributing to Django
-======================
+=======================
+Contribution Guidelines
+=======================
 
-As an open source project, Django welcomes contributions of many forms.
+This repository contains an open-source Django framework study snapshot.
+Contributions here should focus on reproducible examples, documentation,
+tests, and clearly explained improvements to the local snapshot.
 
-Examples of contributions include:
+Submitting a change
+===================
 
-* Code patches
-* Documentation improvements
-* Bug reports and patch reviews
+* Create a focused branch for your change.
+* Include a clear description and steps to reproduce any reported issue.
+* Add or update tests where appropriate.
+* Run relevant tests before opening a pull request.
+* Preserve existing copyright notices and license terms.
 
-Extensive contribution guidelines are available in the repository at
-``docs/internals/contributing/``, or online at:
+Community standards
+===================
 
-https://docs.djangoproject.com/en/dev/internals/contributing/
+Keep discussions respectful, constructive, and inclusive.
 
-**Warning: non-trivial pull requests (anything more than fixing a typo) without
-Trac tickets will be closed!** `Please file a ticket`__ to suggest changes.
+Upstream project
+================
 
-__ https://code.djangoproject.com/newticket
-
-Django uses Trac to keep track of bugs, feature requests, and associated
-patches because GitHub doesn't provide adequate tooling for its community.
-Patches can be submitted as pull requests, but if you don't file a ticket,
-it's unlikely that we'll notice your contribution.
-
-Code of Conduct
-===============
-
-As a contributor, you can help us keep the Django community open and inclusive.
-Please read and follow our `Code of Conduct <https://www.djangoproject.com/conduct/>`_.
+For contributions to Django itself, follow the original
+`Django contribution guidelines <https://docs.djangoproject.com/en/dev/internals/contributing/>`_
+and its `Code of Conduct <https://www.djangoproject.com/conduct/>`_.
+See `source provenance <SNAPSHOT_SOURCE.md>`_ for the origin of this snapshot.
